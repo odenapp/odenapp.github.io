@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "games": [
+    {"id": "blokita", "name": "Blokita", "package": "com.odenapp.blokita", "published": true, "tagline": {"tr": "Blokları yerleştir, çizgiyi tamamla", "en": "Place blocks, complete lines"}},
+    {"id": "rectita", "name": "Rectita", "package": "com.odenapp.rectita", "published": true, "tagline": {"tr": "Her sayıya bir dikdörtgen", "en": "A rectangle for every number"}},
+    {"id": "starita", "name": "Starita", "package": "com.odenapp.starita", "published": true, "tagline": {"tr": "Her satıra, sütuna, bölgeye bir yıldız", "en": "One star per row, column, region"}},
+    {"id": "linita", "name": "Linita", "package": "com.odenapp.linita", "published": true, "tagline": {"tr": "Tek çizgiyle bütün kareleri doldur", "en": "Fill every square with one line"}},
+    {"id": "sortita", "name": "Sortita", "package": "com.odenapp.sortita", "published": true, "tagline": {"tr": "Aynı renkleri bir araya topla", "en": "Sort matching colours together"}}
+  ]
+}
