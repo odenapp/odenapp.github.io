@@ -7,6 +7,7 @@
     {"id": "linita", "name": "Linita", "package": "com.odenapp.linita", "published": true, "tagline": {"tr": "Tek çizgiyle bütün kareleri doldur", "en": "Fill every square with one line"}},
     {"id": "sortita", "name": "Sortita", "package": "com.odenapp.sortita", "published": true, "tagline": {"tr": "Aynı renkleri bir araya topla", "en": "Sort matching colours together"}},
     {"id": "pixita", "name": "Pixita", "package": "com.odenapp.pixita", "published": true, "tagline": {"tr": "Kareleri doldur, resmi ortaya çıkar", "en": "Fill the squares, reveal the picture"}},
-    {"id": "bouncita", "name": "Bouncita", "package": "com.odenapp.bouncita", "published": false, "tagline": {"tr": "Nişan al, sektir, tuğlaları kır", "en": "Aim, bounce, break the bricks"}}
+    {"id": "bouncita", "name": "Bouncita", "package": "com.odenapp.bouncita", "published": false, "tagline": {"tr": "Nişan al, sektir, tuğlaları kır", "en": "Aim, bounce, break the bricks"}},
+    {"id": "mergita", "name": "Mergita", "package": "com.odenapp.mergita", "published": false, "tagline": {"tr": "Aynı sayıları bağla, büyüt", "en": "Link equal numbers, grow big"}}
   ]
 }
