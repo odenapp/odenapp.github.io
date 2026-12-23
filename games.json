@@ -9,6 +9,6 @@
     {"id": "pixita", "name": "Pixita", "package": "com.odenapp.pixita", "published": true, "tagline": {"tr": "Kareleri doldur, resmi ortaya çıkar", "en": "Fill the squares, reveal the picture"}},
     {"id": "bouncita", "name": "Bouncita", "package": "com.odenapp.bouncita", "published": true, "tagline": {"tr": "Nişan al, sektir, tuğlaları kır", "en": "Aim, bounce, break the bricks"}},
     {"id": "mergita", "name": "Mergita", "package": "com.odenapp.mergita", "published": false, "tagline": {"tr": "Aynı sayıları bağla, büyüt", "en": "Link equal numbers, grow big"}},
-    {"id": "arrowita", "name": "Arrowita", "package": "com.odenapp.arrowita", "published": false, "tagline": {"tr": "Oklara dokun, tahtayı boşalt", "en": "Tap the arrows, clear the board"}}
+    {"id": "arrowita", "name": "Arrowita", "package": "com.odenapp.arrowita", "published": true, "tagline": {"tr": "Oklara dokun, tahtayı boşalt", "en": "Tap the arrows, clear the board"}}
   ]
 }
