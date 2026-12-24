@@ -11,6 +11,6 @@
     {"id": "mergita", "name": "Mergita", "package": "com.odenapp.mergita", "published": false, "tagline": {"tr": "Aynı sayıları bağla, büyüt", "en": "Link equal numbers, grow big"}},
     {"id": "arrowita", "name": "Arrowita", "package": "com.odenapp.arrowita", "published": true, "tagline": {"tr": "Oklara dokun, tahtayı boşalt", "en": "Tap the arrows, clear the board"}},
     {"id": "ringita", "name": "Ringita", "package": "com.odenapp.ringita", "published": false, "tagline": {"tr": "Tam anında dokun, halkayı doldur", "en": "Tap in time, fill the ring"}},
-    {"id": "tilita", "name": "Tilita", "package": "com.odenapp.tilita", "published": false, "tagline": {"tr": "Aynı taşları eşle, tahtayı boşalt", "en": "Match the tiles, clear the board"}}
+    {"id": "tilita", "name": "Tilita", "package": "com.odenapp.tilita", "published": true, "tagline": {"tr": "Aynı taşları eşle, tahtayı boşalt", "en": "Match the tiles, clear the board"}}
   ]
 }
